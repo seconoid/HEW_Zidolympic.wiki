@@ -15,5 +15,6 @@ C:\opencv\build\javaここの中にあるJarファイルを選択
 追加したら、OPENCV－300.Jarのツリーを展開し、ネイティブ・ライブラリーのロケーションを選択・編集する
 #８
 C:\opencv\build\java\x64ここをロケーションに設定
-
 ### 以上で起動するはず
+参考ページ
+http://opencv.blog.jp/java
